@@ -5,7 +5,7 @@ use clipboard::ClipboardProvider;
 
 fn main() {
     let mut rng = rand::thread_rng();
-    let symbols = b"!^()-_=+[]{}<>?";
+    let symbols = b"!^()-_=+[]{}<>";
     let numbers = b"0123456789";
     let alphanumeric = b"ABCDEFGHJKLMNOPQRSTUVWXYZabcdefghjkmnopqrstuvwxyz";
 
@@ -15,12 +15,12 @@ fn main() {
         .collect();
 
     // Generate 3 random symbols
-    let sym_part: String = (0..3)
+    let sym_part: String = (0..2)
         .map(|_| symbols[rng.gen_range(0..symbols.len())] as char)
         .collect();
 
     // Generate 6 random alphanumeric characters
-    let alpha_part: String = (0..6)
+    let alpha_part: String = (0..4)
         .map(|_| alphanumeric[rng.gen_range(0..alphanumeric.len())] as char)
         .collect();
 
